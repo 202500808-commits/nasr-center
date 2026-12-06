@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سنتر نصر — أولى ثانوي | كفر الدوار</title>
+<meta name="description" content="سنتر نصر التعليمي للمرحلة الثانوية — كفر الدوار، بخبرة أكثر من ٣٠ سنة في التدريس، ومدرسين لكل مادة. حجز أولى ثانوي ترم تاني، فيديوهات شرح، قسم البكالوريا.">
+<meta property="og:title" content="سنتر نصر — أولى ثانوي">
+<meta property="og:description" content="حجز ترم تاني أولى ثانوي — كفر الدوار، دوران سيدي شحاته. مدرسين لكل مادة.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://202500808-commits.github.io/nasr-center/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://202500808-commits.github.io/nasr-center/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1a1e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+<body>
+
+<div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+
+<div class="bg-fx" aria-hidden="true">
+  <div class="grid-lines"></div>
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="glow g3"></div>
+  <div class="formulas">
+    <span style="--x:5%;--y:16%;--d:0s">F = ma</span>
+    <span style="--x:84%;--y:10%;--d:2.4s">v = u + at</span>
+    <span style="--x:9%;--y:70%;--d:4.1s">E = mc²</span>
+    <span style="--x:76%;--y:60%;--d:1.2s">W = Fd</span>
+    <span style="--x:44%;--y:88%;--d:3.3s">P = IV</span>
+    <span style="--x:22%;--y:38%;--d:5.2s">Q = mcΔT</span>
+  </div>
+</div>
+
+<header class="site-head" id="top">
+  <a class="brand" href="#top">
+    <span class="brand-logo"><img src="assets/logo.png" alt="لوجو سنتر نصر" width="52" height="52"></span>
+    <span class="brand-text">
+      <strong id="brandName">سنتر نصر</strong>
+      <small>Nasr Education Center · كفر الدوار</small>
+    </span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#about" data-nav>عن السنتر</a>
+    <a href="#why" data-nav>ليه إحنا</a>
+    <a href="#ads" data-nav>الإعلان</a>
+    <a href="#mohamed" data-nav>مستر محمد</a>
+    <a href="#videos" data-nav>الفيديوهات</a>
+    <a href="#bac" data-nav>البكالوريا</a>
+    <a href="#comments" data-nav>الكومنتات</a>
+    <a href="#location" data-nav>المكان</a>
+  </nav>
+  <a class="btn btn-primary head-cta" href="#booking">احجز الترم التاني</a>
+  <button class="nav-toggle" id="navToggle" aria-label="القائمة" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="pill reveal"><i class="dot"></i> ترم تاني — أولى ثانوي</span>
+      <h1 class="reveal">أولى ثانوي<br><em>مدرس لكل مادة</em></h1>
+      <p class="lead reveal">
+        شرح من الأساس، وحل مع بعض على السبورة، وامتحانات دورية طول الشهر، ومتابعة مع ولي الأمر، تعرف منها إنت واقف فين.
+        وفي كل مادة مدرسها، وأكتر من مدرس للمادة الواحدة. في <strong>سنتر نصر</strong> بكفر الدوار، المادة بتبقى أسهل لما حد يمشي معاك خطوة بخطوة.
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary ripple" href="#booking">احجز الترم التاني</a>
+        <a class="btn btn-ghost ripple" href="#videos">شوف فيديوهات الشرح</a>
+      </div>
+      <ul class="quick-facts reveal">
+        <li><span>المكان</span><strong>كفر الدوار — دوران سيدي شحاته</strong></li>
+        <li><span>المواعيد</span><strong class="ph" id="quickSched">تتحدد قبل بداية الترم</strong></li>
+        <li><span>سعر الشهر</span><strong class="ph" id="quickPrice">يعلن قبل الحجز</strong></li>
+      </ul>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="spot" id="spot"></div>
+      <div class="atom">
+        <span class="ring r1"></span>
+        <span class="ring r2"></span>
+        <span class="ring r3"></span>
+        <span class="nucleus"><img src="assets/logo.png" alt=""></span>
+        <span class="electron e1"></span>
+        <span class="electron e2"></span>
+        <span class="electron e3"></span>
+      </div>
+      <div class="art-card c1 tilt"><b>مدرس لكل مادة</b><span>أولى ثانوي</span></div>
+      <div class="art-card c2 tilt"><b>امتحانات دورية</b><span>طول الشهر</span></div>
+      <div class="art-card c3 tilt"><b>6 جلسات</b><span>مشروع البكالوريا</span></div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-in">
+      <span>أولى ثانوي</span><i></i><span>مدرس لكل مادة</span><i></i><span>ترم تاني</span><i></i><span>فيزياء</span><i></i><span>كفر الدوار</span><i></i><span>البكالوريا</span><i></i><span>ملازم</span><i></i><span>امتحانات</span><i></i>
+      <span>أولى ثانوي</span><i></i><span>مدرس لكل مادة</span><i></i><span>ترم تاني</span><i></i><span>فيزياء</span><i></i><span>كفر الدوار</span><i></i><span>البكالوريا</span><i></i><span>ملازم</span><i></i><span>امتحانات</span><i></i>
+    </div>
+  </div>
+
+
+  <section class="section ad" id="ads">
+    <div class="sec-head">
+      <span class="kicker">إعلان السنتر</span>
+      <h2 class="reveal">شوف سنتر نصر بنفسك</h2>
+      <p class="reveal">الأولاد، الحصص، والملازم — في أقل من دقيقة.</p>
+    </div>
+    <div class="ad-stage reveal">
+      <span class="ad-glow" aria-hidden="true"></span>
+      <span class="ad-chip chip-1" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3 1 8l11 5 9-4.1V16h2V8L12 3zM5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.2-7-3.2z"/></svg> حصص</span>
+      <span class="ad-chip chip-2" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 17.2 14.1 6.1l3.8 3.8L6.8 21H3v-3.8zM15.5 4.7l1.9-1.9a1.5 1.5 0 0 1 2.1 0l1.7 1.7a1.5 1.5 0 0 1 0 2.1l-1.9 1.9-3.8-3.8z"/></svg> طلبة</span>
+      <span class="ad-chip chip-3" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 4h6a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4V4zm16 0h-6a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h6V4z"/></svg> ملازم</span>
+      <div class="ad-wrap">
+        <video id="adVideo" class="ad-video" controls playsinline preload="metadata" poster="assets/ad-poster.jpg">
+          <source src="assets/promo-ad.mp4" type="video/mp4">
+        </video>
+        <button class="ad-play" id="adPlay" type="button"><span class="ad-play-ico" aria-hidden="true"></span> شغل الإعلان</button>
+      </div>
+    </div>
+    <div class="ad-cta-row reveal">
+      <a class="btn btn-primary ripple ad-btn" href="#booking">احجز الترم التاني</a>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div class="about-copy">
+        <span class="kicker">عن السنتر</span>
+        <h2 class="reveal" id="aboutTitle">سنتر نصر — أكثر من ٣٠ سنة خبرة في الفيزياء</h2>
+        <p class="about-lead reveal" id="aboutLead">
+          سنتر نصر التعليمي للمرحلة الثانوية في كفر الدوار. بقاله سنين شغال،
+          ومعاه سنين طويلة من الخبرة في تدريس الفيزياء.
+        </p>
+        <p class="reveal" id="aboutP1">
+          السنتر صاحبه <strong>مستر محمد نصر</strong>. والخبرة اللي بنتكلم عنها مش كلام إعلانات:
+          طريقة الشرح اتبنت حصة ورا حصة، من الأسئلة اللي الطلبة بتسألها، ومن الأخطاء اللي بتتكرر
+          في الامتحانات، ومن المنهج اللي بيتغير كل سنة.
+        </p>
+        <p class="reveal" id="aboutP2">
+          عشان كده الحصة عندنا مش قراية من الكتاب. بنبدأ من الفكرة، بنفكك القانون، بنحل مع بعض،
+          وبعدين نشوف الطالب لوحده بيعمل إيه — وده اللي بيبان في الامتحان.
+        </p>
+        <p class="reveal" id="aboutP3">
+          لو إنت في أولى ثانوي وبتبدأ ترم تاني، ده أحسن وقت تبدأ فيه صح.
+          المكان في كفر الدوار، والأماكن في المجموعة محدودة.
+        </p>
+        <div class="pillars reveal">
+          <div><b>أكثر من ٣٠ سنة</b><span>خبرة في تدريس الفيزياء</span></div>
+          <div><b>شرح من الأساس</b><span>الفكرة قبل المعادلة</span></div>
+          <div><b>متابعة</b><span>مع ولي الأمر</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section teacher" id="mohamed">
+    <div class="teacher-grid">
+      <div class="teacher-copy">
+        <span class="kicker">مستر محمد</span>
+        <h2 class="reveal">مؤسس السنتر</h2>
+        <p class="teacher-name reveal"><b>مستر محمد نصر</b><span class="en">Mr. Mohamed Nasr</span></p>
+        <span class="teacher-role reveal">مؤسس سنتر نصر · معلم فيزياء · أكثر من ٣٠ سنة خبرة</span>
+        <p class="reveal">مستر محمد نصر صاحب سنتر نصر ومؤسسه، ومعلم فيزياء بخبرة أكتر من ٣٠ سنة. الطريقة اللي بنشتغل بيها اتبنت حصة ورا حصة، من الأسئلة اللي الطلبة بتسألها ومن الأخطاء اللي بتتكرر في الامتحانات. والسنتر فيه فريق مدرسين لكل مادة، وأكتر من مدرس للمادة الواحدة — كل واحد متخصص في مادته.</p>
+        <p class="reveal">وفي كل مادة، الحصة بتبدأ من الفكرة قبل القانون، وبتتحل على السبورة مع المدرس، والمدرس بيمشي معاك مستواك أول بأول: امتحانات دورية طول الشهر، ومتابعة مع ولي الأمر.</p>
+        <a class="btn btn-primary ripple" href="#booking">احجز الترم التاني</a>
+      </div>
+      <div class="teacher-media reveal">
+        <div class="teacher-portrait"><img src="assets/teacher.jpg" alt="مستر محمد نصر"></div>
+        <p class="teacher-note">مؤسس سنتر نصر · معلم فيزياء</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <div class="sec-head">
+      <span class="kicker">ليه إحنا</span>
+      <h2 class="reveal">الفرق مش في المنهج، الفرق في الطريقة</h2>
+      <p class="reveal">نفس الكتاب ونفس الامتحان — اللي بيفرق هو الشرح، والمتابعة، وفريق المدرسين.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal tilt">
+        <span class="ico">①</span>
+        <h3>أكتر من مدرس لكل مادة</h3>
+        <p>كل مادة ليها مدرسها، وأكتر من مدرس للمادة الواحدة — كل واحد متخصص في مادته.</p>
+      </article>
+      <article class="card reveal tilt">
+        <span class="ico">②</span>
+        <h3>شرح من الصفر</h3>
+        <p>بنبدأ من الفكرة قبل القاعدة، عشان تفهم ليه بتتستخدم، مش بس تحفظها.</p>
+      </article>
+      <article class="card reveal tilt">
+        <span class="ico">③</span>
+        <h3>حل مع بعض كل حصة</h3>
+        <p>بنحل مع بعض على السبورة، وبنشوف أشهر الأفكار اللي بتتكرر في الامتحان.</p>
+      </article>
+      <article class="card reveal tilt">
+        <span class="ico">④</span>
+        <h3>امتحانات دورية طول الشهر</h3>
+        <p>امتحانات دورية طول الشهر، ومتابعة مع ولي الأمر أول بأول — تعرف إنت فين بدري، وبنحدد معاك اللي محتاج تقوية فيه.</p>
+      </article>
+      <article class="card reveal tilt">
+        <span class="ico">⑤</span>
+        <h3>ملازم ومذكرات</h3>
+        <p>ملخص الحصة وبنك أسئلة على المنهج، بتيجي قبل الحصة مش بعدها.</p>
+      </article>
+      <article class="card reveal tilt">
+        <span class="ico">⑥</span>
+        <h3>متابعة على واتساب</h3>
+        <p>أي سؤال ييجي في بالك بين الحصص، ابعت واتساب وهتلاقي رد.</p>
+      </article>
+      <article class="card reveal tilt">
+        <span class="ico">⑦</span>
+        <h3>مجموعة صغيرة</h3>
+        <p>العدد محدود في المجموعة، عشان كل طالب ياخد وقته في الشرح والأسئلة.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section booking" id="booking">
+    <div class="booking-grid reveal">
+      <div class="booking-info">
+        <span class="kicker">حجز الترم التاني</span>
+        <h2>حجز الترم التاني — أولى ثانوي</h2>
+        <p>املا البيانات وهتفتح لك رسالة واتساب جاهزة فيها كل التفاصيل، تبعتها وبنأكد لك المكان.</p>
+        <ul class="book-list">
+          <li><span>المواد</span><b>كل مواد أولى ثانوي</b></li>
+          <li><span>الصف</span><b>أولى ثانوي</b></li>
+          <li><span>الترم</span><b>التاني</b></li>
+          <li><span>المواعيد</span><b class="ph" id="bookSched">تتحدد</b></li>
+          <li><span>سعر الشهر</span><b class="ph" id="bookPrice">يعلن</b></li>
+        </ul>
+        <p class="note" id="bookNote">الأماكن محدودة — الحجز بيتم بالأولوية.</p>
+        <ol class="book-steps">
+          <li><b>١</b><span>املا البيانات في الفورم</span></li>
+          <li><b>٢</b><span>ابعت رسالة الواتساب الجاهزة</span></li>
+          <li><b>٣</b><span>بنأكد لك المكان والمواعيد</span></li>
+        </ol>
+      </div>
+
+      <form class="book-form" id="bookForm" novalidate>
+        <h3>بيانات حجز الترم التاني</h3>
+        <label>اسم الطالب
+          <input type="text" id="fName" name="name" placeholder="اكتب الاسم بالكامل" autocomplete="name" required>
+        </label>
+        <label>المدرسة
+          <input type="text" id="fSchool" name="school" placeholder="اسم المدرسة" autocomplete="organization">
+        </label>
+        <label>المواد اللي محتاجها (اختياري)
+          <input type="text" id="fSubjects" name="subjects" placeholder="مثلاً: فيزياء وكيمياء">
+        </label>
+        <label>رقم الواتساب
+          <input type="tel" id="fPhone" name="phone" placeholder="01xxxxxxxxx" inputmode="tel" autocomplete="tel" required>
+        </label>
+        <label>ملاحظات (اختياري)
+          <textarea id="fNote" name="note" rows="2" placeholder="مثلاً: عايز أعرف المواعيد المتاحة"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block ripple">احجز الترم التاني</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="videos">
+    <div class="sec-head">
+      <span class="kicker">فيديوهات الشرح</span>
+      <h2 class="reveal">فيديوهات الشرح على المنصة</h2>
+      <p class="reveal">الحصص والمراجعات بتترفع على منصة السنتر، واللينك بيتبعت بعد تأكيد الحجز.</p>
+    </div>
+    <div class="platform-card reveal">
+      <div class="platform-art" aria-hidden="true">
+        <svg viewBox="0 0 320 200" role="img">
+          <rect x="26" y="18" width="268" height="150" rx="14" fill="#0f1c40"/>
+          <rect x="34" y="26" width="252" height="126" rx="9" fill="#eaf6f9"/>
+          <circle cx="160" cy="86" r="30" fill="#2b3a86"/>
+          <path d="M150 70l26 16-26 16z" fill="#fff"/>
+          <rect x="56" y="34" width="60" height="7" rx="3.5" fill="#37b7d2"/>
+          <rect x="56" y="48" width="34" height="6" rx="3" fill="#c7d7de"/>
+          <rect x="56" y="112" width="120" height="8" rx="4" fill="#c7d7de"/>
+          <rect x="56" y="128" width="86" height="8" rx="4" fill="#dfe8ec"/>
+          <rect x="120" y="168" width="80" height="10" rx="5" fill="#0f1c40"/>
+          <rect x="16" y="178" width="288" height="12" rx="6" fill="#2b3a86"/>
+        </svg>
+      </div>
+      <b>الشرح كامل على المنصة</b>
+      <p>لو غبت أو نسيت جزء، ترجع للحصة في أي وقت من الموبايل. لينك المنصة بيوصلك على واتساب بعد ما تحجز.</p>
+      <ul class="platform-feats">
+        <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3 1 8l11 5 9-4.1V16h2V8L12 3zM5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.2-7-3.2z"/></svg> حصة أول بأول</li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 4h6a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4V4zm16 0h-6a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h6V4z"/></svg> ملازم وواجبات</li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 17.2 14.1 6.1l3.8 3.8L6.8 21H3v-3.8zM15.5 4.7l1.9-1.9a1.5 1.5 0 0 1 2.1 0l1.7 1.7a1.5 1.5 0 0 1 0 2.1l-1.9 1.9-3.8-3.8z"/></svg> مراجعة قبل الامتحان</li>
+      </ul>
+      <a class="btn btn-primary ripple" href="#booking">احجز الترم التاني</a>
+    </div>
+  </section>
+
+  <section class="section bac" id="bac">
+    <div class="sec-head">
+      <span class="kicker">البكالوريا</span>
+      <h2 class="reveal">المشروع البحثي للبكالوريا</h2>
+      <p class="reveal">مشروع بحثي بيشتغل عليه الطالب مع مجموعته: بياخدوا مشكلة حقيقية، يجمعوا عنها معلومات، يحللوها، ويطلعوا بمنتج نهائي. دي خريطة المشروع كاملة — الجلسات والأدوار والشروط.</p>
+    </div>
+
+    <div class="bac-facts reveal">
+      <div><span>الجهة</span><strong>مديرية التربية والتعليم بالبحيرة — توجيه عام العلوم</strong></div>
+      <div><span>المادة</span><strong>الفيزياء والكيمياء</strong></div>
+      <div><span>عدد الجلسات</span><strong>6 جلسات</strong></div>
+      <div><span>التسليم النهائي</span><strong>29 مارس 2027</strong></div>
+    </div>
+
+      <div class="counter"><b data-count="2">0</b><span>ساعة لكل جلسة</span></div>
+      <div class="counter"><b data-count="6">0</b><span>أدوار ومهام</span></div>
+      <div class="counter"><b data-count="7">0</b><span>مواعيد حتى التسليم</span></div>
+    </div>
+
+    <h3 class="sub-head">الجدول الزمني</h3>
+    <div class="timeline">
+      <div class="tl reveal"><b>الجلسة الأولى</b><p class="date">8 ديسمبر 2026</p><span>تحديد المشكلة والتخطيط</span></div>
+      <div class="tl reveal"><b>الجلسة الثانية</b><p class="date">22 ديسمبر 2026</p><span>جمع المعلومات والبيانات</span></div>
+      <div class="tl reveal"><b>الجلسة الثالثة</b><p class="date">11 يناير 2027</p><span>تحليل المعلومات وتنظيمها</span></div>
+      <div class="tl reveal"><b>الجلسة الرابعة</b><p class="date">10 فبراير 2027</p><span>تنفيذ المشروع وتطويره</span></div>
+      <div class="tl reveal"><b>الجلسة الخامسة</b><p class="date">22 فبراير 2027</p><span>إعداد النتائج والتوصيات والتقرير</span></div>
+      <div class="tl reveal"><b>الجلسة السادسة</b><p class="date">16 مارس 2027</p><span>المراجعة النهائية والعرض</span></div>
+      <div class="tl final reveal"><b>التسليم النهائي</b><p class="date">29 مارس 2027</p><span>تسليم المشروع كامل</span></div>
+    </div>
+
+    <h3 class="sub-head">الأدوار والمسؤوليات</h3>
+    <div class="roles">
+      <div class="role reveal">
+        <h4><i></i> دور الطالب</h4>
+        <ul><li>فهم المشروع</li><li>البحث وجمع المعلومات</li><li>تحليل النتائج</li><li>إعداد التقرير والعرض</li></ul>
+      </div>
+      <div class="role reveal">
+        <h4><i></i> دور المجموعة</h4>
+        <ul><li>توزيع المهام</li><li>التعاون وتبادل الأفكار</li><li>متابعة الإنجاز</li><li>مراجعة المنتج النهائي والعرض الجماعي</li></ul>
+      </div>
+      <div class="role reveal">
+        <h4><i></i> دور المعلم</h4>
+        <ul><li>التوجيه ودعم البحث والاستقصاء</li><li>متابعة الجلسات</li><li>تقديم التغذية الراجعة</li><li>توثيق الأداء</li></ul>
+      </div>
+      <div class="role reveal">
+        <h4><i></i> دور الموجه</h4>
+        <ul><li>الدعم الفني</li><li>توحيد الآليات التقنية</li><li>متابعة الجلسات ومراجعة الأداء</li><li>معالجة التحديات</li><li>حضور ومتابعة العروض النهائية وتسليم المشروع</li></ul>
+      </div>
+      <div class="role reveal">
+        <h4><i></i> دور ولي الأمر</h4>
+        <ul><li>تهيئة بيئة التعلم</li><li>التشجيع ومتابعة الالتزام</li><li>دعم الاستقلالية</li><li>التواصل مع المدرسة والدعم المطلوب</li></ul>
+      </div>
+      <div class="role reveal">
+        <h4><i></i> الإدارة المدرسية</h4>
+        <ul><li>الإشراف العام وتكليف المعلمين بالمهام الفنية</li><li>توفير وإتاحة الإمكانيات والموارد (المعامل، المكتبة، الوسائل التكنولوجية)</li><li>التنسيق للعروض النهائية</li><li>حصر وتوثيق البيانات واعتماد النتائج والتقارير</li><li>متابعة أعضاء فريق العمل والمكلفين والموارد البديلة لهم</li></ul>
+      </div>
+    </div>
+
+    <h3 class="sub-head">شروط التنفيذ</h3>
+    <ul class="conds reveal">
+      <li>6 جلسات متتابعة لكل مشروع.</li>
+      <li>كل جلسة مدتها ساعتان من حصص المادة.</li>
+      <li>مواعيد موحدة وفق الجدول الزمني المحدد من الوزارة.</li>
+    </ul>
+
+    <h3 class="sub-head">نصايح تخلّص بيها المشروع صح</h3>
+    <div class="tips">
+      <div class="tip reveal"><b>اختار مشكلة قابلة للقياس.</b> من منهج الفيزياء أو الكيمياء نفسها، مش موضوع عام.</div>
+      <div class="tip reveal"><b>خطّط الست جلسات من الأول.</b> كل جلسة بتعمل فيها إيه، مكتوب قبل ما تبدأ.</div>
+      <div class="tip reveal"><b>وزّع الأدوار مكتوبة.</b> مين بيجمع، مين بيحلل، مين بيكتب، ومين بيعرض.</div>
+      <div class="tip reveal"><b>وثّق كل جلسة.</b> محضر قصير + صور + اللي اتفقتم عليه، عشان التقرير النهائي يبقى جاهز.</div>
+      <div class="tip reveal"><b>سجّل المصادر من أول يوم.</b> كل كتاب أو موقع أو تجربة استخدمتها.</div>
+      <div class="tip reveal"><b>حضّر العرض بدري.</b> خلّصه قبل الجلسة السادسة بأسبوع وجرّبه مرة لوحدك.</div>
+      <div class="tip reveal"><b>اسأل في الجلسة نفسها.</b> بدل ما الأسئلة تتراكم لحد آخر يوم.</div>
+      <div class="tip reveal"><b>احتفظ بنسخة PDF.</b> من التقرير والعرض قبل التسليم النهائي.</div>
+    </div>
+
+    <div class="bac-videos reveal">
+      <div>
+        <b>فيديوهات البكالوريا</b>
+        <p>بتتنزل على صفحة السنتر على فيسبوك: شرح خطوات المشروع وجلساته أول بأول. تابع الصفحة وهتلاقيها هناك.</p>
+      </div>
+      <a class="btn btn-primary ripple" id="fbPage" href="#" target="_blank" rel="noopener">تابع صفحة السنتر</a>
+    </div>
+
+    <p class="source">الجدول والأدوار والشروط منشورة من مديرية التربية والتعليم بالبحيرة — توجيه عام العلوم. النصايح من عندنا.</p>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="sec-head">
+      <span class="kicker">الكومنتات</span>
+      <h2 class="reveal">قولنا رأيك</h2>
+      <p class="reveal">اكتب كومنتك، وهينشر على الصفحة بعد المراجعة. مفيش حسابات ولا تسجيل.</p>
+    </div>
+
+    <div class="comments-wrap">
+      <form class="comment-form reveal" id="commentForm" novalidate>
+        <h3>اكتب كومنت</h3>
+        <label>اسمك
+          <input type="text" id="cName" placeholder="الاسم اللي يظهر مع الكومنت" autocomplete="name" required>
+        </label>
+        <label>الصف (اختياري)
+          <select id="cGrade">
+            <option value="">اختار...</option>
+            <option>أولى ثانوي</option>
+            <option>تانية ثانوي</option>
+            <option>تالتة ثانوي</option>
+            <option>ولي أمر</option>
+          </select>
+        </label>
+        <label>كومنتك
+          <textarea id="cText" rows="4" placeholder="اكتب اللي عايز تقوله عن الحصص أو السنتر" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block ripple">ابعت الكومنت</button>
+        <p class="form-msg" id="cMsg" role="status"></p>
+      </form>
+
+      <div class="comment-wall reveal">
+        <div class="wall-head">
+          <h3>كومنتات الطلبة</h3>
+          <span class="wall-count" id="wallCount">0 كومنت</span>
+        </div>
+        <div id="wallList" class="wall-list"></div>
+        <div class="wall-empty" id="wallEmpty">
+          <svg class="wall-empty-art" viewBox="0 0 200 120" aria-hidden="true">
+            <rect x="18" y="16" width="120" height="66" rx="16" fill="#eaf6f9" stroke="#37b7d2" stroke-width="3"/>
+            <path d="M48 82l-6 20 24-20z" fill="#eaf6f9" stroke="#37b7d2" stroke-width="3"/>
+            <rect x="34" y="34" width="70" height="7" rx="3.5" fill="#9fc3d0"/>
+            <rect x="34" y="50" width="48" height="7" rx="3.5" fill="#c7d7de"/>
+            <circle cx="152" cy="66" r="22" fill="#2b3a86"/>
+            <circle cx="152" cy="59" r="7" fill="#fff"/>
+            <path d="M139 80c2-8 7-11 13-11s11 3 13 11z" fill="#fff"/>
+          </svg>
+          <p>لسه مفيش كومنتات منشورة. أول واحد يكتب يبقى أول واحد يظهر.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section location" id="location">
+    <div class="loc-grid">
+      <div class="loc-copy reveal">
+        <span class="kicker">المكان</span>
+        <h2>السنتر في كفر الدوار</h2>
+        <p class="addr" id="siteAddress">
+          دوران سيدي شحاته، خلف جزارة عباد الرحمن، بشارعين.
+        </p>
+        <ul class="loc-list">
+          <li>علامة واضحة: جزارة عباد الرحمن، والسنتر خلفها.</li>
+          <li>بشارعين من دوران سيدي شحاته.</li>
+        </ul>
+        <a class="btn btn-ghost ripple" id="mapLink" href="#" target="_blank" rel="noopener">افتح المكان على الخريطة</a>
+      </div>
+      <div class="map-wrap reveal">
+        <div class="map-fallback" aria-hidden="true">
+          <span class="mf-pin"></span>
+          <b>سنتر نصر</b>
+          <span>كفر الدوار — دوران سيدي شحاته</span>
+          <a class="mf-btn" id="mapFallbackLink" href="#" target="_blank" rel="noopener">افتح على الخريطة</a>
+        </div>
+        <iframe id="mapFrame" title="موقع السنتر على الخريطة" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <span class="map-tag"><i></i>سنتر نصر — دوران سيدي شحاته</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="sec-head">
+      <span class="kicker">أسئلة</span>
+      <h2 class="reveal">أسئلة بتتكرر</h2>
+    </div>
+    <div class="faq" id="faqList">
+      <details class="reveal" open><summary>بتدرسون إيه لأولى ثانوي؟</summary><p>أولى ثانوي بكل موادها. الحصة بتبدأ من الأساس، وكل مادة ليها مدرسها، وأكتر من مدرس للمادة الواحدة.</p></details>
+      <details class="reveal"><summary>الحجز بيتم إزاي؟</summary><p>املا الفورم، وهتفتح لك رسالة واتساب فيها بياناتك، ابعتها وهنأكد لك المكان. مفيش دفع من الموقع.</p></details>
+      <details class="reveal"><summary>الدفع إزاي؟</summary><p>بنتفق على التفاصيل معاك على واتساب وقت تأكيد الحجز.</p></details>
+      <details class="reveal"><summary>في مواعيد تانية غير المعلنة؟</summary><p>المواعيد بتتحدد بعد الحجز. ابعتلنا على واتساب وهنقولك أقرب مجموعة متاحة.</p></details>
+      <details class="reveal"><summary>لو غبت عن حصة؟</summary><p>فيديوهات الشرح بتترفع على الموقع، ترجع للحصة وقت ما تحب، من الموبايل.</p></details>
+      <details class="reveal"><summary>المكان فين بالظبط؟</summary><p>كفر الدوار، دوران سيدي شحاته، خلف جزارة عباد الرحمن، بشارعين. الخريطة في قسم المكان فوق.</p></details>
+      <details class="reveal"><summary>فيه قسم للبكالوريا؟</summary><p>أيوه، فيه قسم كامل فيه الجدول والأدوار والشروط ونصايح، وفيديوهات البكالوريا.</p></details>
+    </div>
+    <p class="faq-ask reveal">لسه عندك سؤال مش هنا؟ <a id="faqWa" href="#" target="_blank" rel="noopener">ابعتلنا على واتساب</a> وهنرد عليك.</p>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <img src="assets/logo.png" alt="" width="44" height="44">
+      <div>
+        <strong id="footName">سنتر نصر</strong>
+        <span>Nasr Education Center · كفر الدوار، البحيرة</span>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="#booking">حجز الترم التاني</a>
+      <a href="#videos">فيديوهات الشرح</a>
+      <a href="#ads">الإعلان</a>
+      <a href="#mohamed">مستر محمد</a>
+      <a href="#bac">البكالوريا</a>
+      <a href="#comments">الكومنتات</a>
+      <a href="#location">المكان</a>
+    </div>
+    <div class="foot-contact">
+      <a id="footWa" href="#" target="_blank" rel="noopener">واتساب السنتر</a>
+      <span id="fbLinks" class="fb-links"></span>
+    </div>
+  </div>
+  <p class="copy">© <span id="year"></span> سنتر نصر — كل الحقوق محفوظة.</p>
+  <p class="credit" dir="ltr">Ad music: "Rynos Theme" — Kevin MacLeod (incompetech.com), licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+</footer>
+
+<a class="fab" id="fabWa" href="#" target="_blank" rel="noopener" aria-label="تواصل على واتساب">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4c1.45.79 3.08 1.2 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2m0 17.9c-1.42 0-2.82-.38-4.04-1.1l-.29-.17-3.18.83.85-3.1-.19-.3a8.05 8.05 0 0 1-1.24-4.3c0-4.45 3.63-8.07 8.09-8.07 2.16 0 4.19.84 5.72 2.37a8.03 8.03 0 0 1 2.37 5.71c0 4.46-3.63 8.08-8.09 8.08m4.44-6.05c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28"/></svg>
+</a>
+
+<button class="to-top" id="toTop" aria-label="أعلى الصفحة">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V19h-2V8.8L6.4 13.4 5 12z"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

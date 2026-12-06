@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم — سنتر نصر</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--teal:#37b7d2;--indigo:#3c53a1;--dark:#0e1a1e;--bg:#f0fafd;--ink:#0e1a1e;--soft:#2f4c57;--muted:#6d8b96;--line:#d9eef4;--green:#1f9d5b;--red:#d93b3b}
+body{margin:0;font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:18px}
+header.top{background:var(--dark);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header.top img{width:40px;height:40px;border-radius:50%;background:#fff;object-fit:contain;padding:2px}
+header.top b{font-size:17px}
+header.top .sp{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;background:#fff;color:var(--indigo);border:1px solid var(--line)}
+.btn.p{background:linear-gradient(135deg,var(--indigo),#2b3c78);color:#fff;border-color:transparent}
+.btn.g{background:var(--green);color:#fff;border-color:transparent}
+.btn.r{background:#fff;color:var(--red);border-color:#f2c9c9}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 20px 40px -34px rgba(14,26,30,.5)}
+.card h3{margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:8px}
+.card h3::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--teal)}
+label{display:block;font-size:13px;font-weight:700;color:var(--soft);margin:10px 0 4px}
+input[type=text],input[type=tel],textarea,select{width:100%;font-family:inherit;font-size:14.5px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#f7fcfe;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px rgba(55,183,210,.16);background:#fff}
+textarea{resize:vertical;min-height:70px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.list-item{border:1px dashed var(--line);border-radius:12px;padding:12px;margin:10px 0;position:relative;background:#fbfeff}
+.list-item .del{position:absolute;inset-inline-end:8px;top:8px;background:#fff;border:1px solid #f2c9c9;color:var(--red);border-radius:8px;padding:4px 10px;font-size:12px;font-weight:800;cursor:pointer}
+.gate{max-width:420px;margin:10vh auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 30px 60px -40px rgba(14,26,30,.6)}
+.gate h2{margin:0 0 6px;font-size:19px}
+.gate p{font-size:13px;color:var(--muted);margin:0 0 14px}
+.hint{font-size:12.5px;color:var(--muted);background:#f7fcfe;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:12px 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.status{font-size:13px;font-weight:800;color:var(--green);min-height:20px;margin-top:8px}
+.cmt{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:#fbfeff;font-size:13.5px}
+.cmt b{display:block;font-size:13px}
+.cmt .meta{font-size:11.5px;color:var(--muted)}
+.hide{display:none!important}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tabs button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;color:var(--soft)}
+.tabs button.on{background:var(--indigo);color:#fff;border-color:transparent}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img src="assets/logo.png" alt="">
+  <b>لوحة تحكم سنتر نصر</b>
+  <div class="sp">
+    <a class="btn" href="index.html" target="_blank" rel="noopener">شوف الموقع</a>
+    <button class="btn p" id="saveBtn">حفظ</button>
+  </div>
+</header>
+
+<div class="gate" id="gate">
+  <h2>لوحة التحكم</h2>
+  <p>اكتب كلمة السر عشان تدخل.</p>
+  <label>كلمة السر</label>
+  <input type="text" id="pass" placeholder="••••••" autocomplete="off">
+  <div class="bar"><button class="btn p" id="enterBtn">دخول</button></div>
+  <p class="hint" id="gateMsg"></p>
+</div>
+
+<div class="wrap hide" id="panel">
+
+  <div class="hint">
+    كل اللي تعدله هنا بيتحفظ على الجهاز اللي إنت عليه، وبعدين تنزّل ملف
+    <b>content.json</b> وتبعتهولنا عشان يترفع على الموقع.
+    عشان التعديلات تنزل للناس على النت لازم الملف يترفع — دي حاجة مش بتتحفظ لوحدها من غير سيرفر.
+  </div>
+
+  <div class="tabs" id="tabs">
+    <button data-t="center" class="on">السنتر</button>
+    <button data-t="booking">الحجز</button>
+    <button data-t="about">عن السنتر</button>
+    <button data-t="videos">فيديوهات الشرح</button>
+    <button data-t="bac">البكالوريا</button>
+    <button data-t="social">فيسبوك</button>
+    <button data-t="comments">الكومنتات</button>
+  </div>
+
+  <section class="card" data-sec="center">
+    <h3>بيانات السنتر</h3>
+    <div class="row">
+      <div><label>الاسم المختصر</label><input type="text" data-k="center.short"></div>
+      <div><label>الاسم الكامل</label><input type="text" data-k="center.name"></div>
+    </div>
+    <label>رقم الواتساب (دولي بدون +، مثال 201012345678)</label>
+    <input type="tel" data-k="center.wa" placeholder="201012345678">
+    <label>العنوان</label>
+    <input type="text" data-k="center.address">
+    <label>نص البحث في الخريطة</label>
+    <input type="text" data-k="center.mapsQuery">
+  </section>
+
+  <section class="card hide" data-sec="booking">
+    <h3>الحجز</h3>
+    <div class="row">
+      <div><label>سعر الترم</label><input type="text" data-k="booking.price"></div>
+      <div><label>المواعيد</label><input type="text" data-k="booking.schedule"></div>
+    </div>
+    <label>ملاحظة تحت الحجز</label>
+    <input type="text" data-k="booking.note">
+  </section>
+
+  <section class="card hide" data-sec="about">
+    <h3>عن السنتر</h3>
+    <label>العنوان</label>
+    <input type="text" data-k="about.title">
+    <label>الجملة الكبيرة</label>
+    <textarea data-k="about.lead"></textarea>
+    <label>الفقرة ١</label>
+    <textarea data-k="about.p1"></textarea>
+    <label>الفقرة ٢</label>
+    <textarea data-k="about.p2"></textarea>
+    <label>الفقرة ٣</label>
+    <textarea data-k="about.p3"></textarea>
+  </section>
+
+  <section class="card hide" data-sec="videos">
+    <h3>فيديوهات الشرح</h3>
+    <div id="videosList"></div>
+    <div class="bar"><button class="btn" id="addVideo">+ ضيف فيديو</button></div>
+    <p class="hint">حط رابط يوتيوب كامل، أو الـ ID بس. لو الفيديو لسه مش مرفوع سيب الخانة فاضية وهيظهر "هيترفع قريب".</p>
+  </section>
+
+  <section class="card hide" data-sec="bac">
+    <h3>فيديوهات البكالوريا + فيديو مستر محمد</h3>
+    <div id="bacList"></div>
+    <div class="bar"><button class="btn" id="addBac">+ ضيف فيديو بكالوريا</button></div>
+    <label>فيديو مستر محمد — رابط فيسبوك</label>
+    <input type="text" data-k="ownerVideo.url">
+    <p class="hint">لينكات فيسبوك بتشتغل على الموقع عن طريق البلاير الرسمي. الموقع بياخد رقم الفيديو من اللينك لوحده.</p>
+  </section>
+
+  <section class="card hide" data-sec="social">
+    <h3>روابط فيسبوك</h3>
+    <div id="fbList"></div>
+    <div class="bar"><button class="btn" id="addFb">+ ضيف رابط</button></div>
+  </section>
+
+  <section class="card hide" data-sec="comments">
+    <h3>الكومنتات</h3>
+    <p class="hint">دي الكومنتات اللي هتظهر على الموقع. ضيف اللي توافق عليه، وامسح اللي مش عايزه.</p>
+    <div id="commentsList"></div>
+    <div class="bar">
+      <button class="btn" id="addComment">+ ضيف كومنت</button>
+      <button class="btn g" id="dlComments">تنزيل comments.json</button>
+    </div>
+  </section>
+
+  <div class="card">
+    <h3>نزّل الملفات</h3>
+    <div class="bar">
+      <button class="btn g" id="dlContent">تنزيل content.json</button>
+      <button class="btn" id="copyContent">انسخ المحتوى</button>
+      <button class="btn r" id="resetBtn">رجّع آخر نسخة محفوظة</button>
+    </div>
+    <p class="status" id="status"></p>
+  </div>
+</div>
+
+<script>
+const DEFAULT_PASS = "nasr2027";
+const LS_KEY = "nasr_content_draft";
+const LS_COMMENTS = "nasr_comments_draft";
+
+let C = null;
+let COMMENTS = [];
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+function get(obj, path) {
+  return path.split(".").reduce((o, k) => (o == null ? o : o[k]), obj);
+}
+function set(obj, path, val) {
+  const parts = path.split(".");
+  let o = obj;
+  for (let i = 0; i < parts.length - 1; i++) {
+    if (typeof o[parts[i]] !== "object" || o[parts[i]] === null) o[parts[i]] = {};
+    o = o[parts[i]];
+  }
+  o[parts[parts.length - 1]] = val;
+}
+
+function ytId(v) {
+  if (!v) return "";
+  const s = String(v).trim();
+  const m = s.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{6,})/);
+  if (m) return m[1];
+  if (/^[A-Za-z0-9_-]{6,}$/.test(s)) return s;
+  return "";
+}
+
+function fbReel(v) {
+  if (!v) return "";
+  const s = String(v).trim();
+  const m = s.match(/(?:reel|videos|share\/r|share\/v)\/([0-9]{6,})/) || s.match(/([0-9]{10,})/);
+  return m ? m[1] : "";
+}
+
+/* ---------- render ---------- */
+function fillFields() {
+  $$("[data-k]").forEach(inp => {
+    const val = get(C, inp.dataset.k);
+    inp.value = val == null ? "" : val;
+  });
+}
+
+function renderVideos() {
+  const box = $("#videosList");
+  box.innerHTML = "";
+  (C.videos || []).forEach((v, i) => {
+    const d = document.createElement("div");
+    d.className = "list-item";
+    d.innerHTML =
+      '<button class="del" data-del="videos" data-i="' + i + '">امسح</button>' +
+      '<label>العنوان</label><input type="text" data-v="videos.' + i + '.title" value="' + (v.title || "").replace(/"/g, "&quot;") + '">' +
+      '<div class="row"><div><label>تحته (الصف/النوع)</label><input type="text" data-v="videos.' + i + '.meta" value="' + (v.meta || "").replace(/"/g, "&quot;") + '"></div>' +
+      '<div><label>رابط يوتيوب أو ID</label><input type="text" data-v="videos.' + i + '.yt" value="' + (v.yt || "").replace(/"/g, "&quot;") + '"></div></div>';
+    box.appendChild(d);
+  });
+}
+
+function renderBac() {
+  const box = $("#bacList");
+  box.innerHTML = "";
+  (C.bacVideos || []).forEach((v, i) => {
+    const d = document.createElement("div");
+    d.className = "list-item";
+    d.innerHTML =
+      '<button class="del" data-del="bacVideos" data-i="' + i + '">امسح</button>' +
+      '<label>العنوان</label><input type="text" data-v="bacVideos.' + i + '.title" value="' + (v.title || "").replace(/"/g, "&quot;") + '">' +
+      '<label>رابط فيسبوك</label><input type="text" data-v="bacVideos.' + i + '.url" value="' + (v.url || "").replace(/"/g, "&quot;") + '">' +
+      '<label>طريقة العرض</label><select data-v="bacVideos.' + i + '.noEmbed">' +
+        '<option value=""' + (v.noEmbed ? '' : ' selected') + '>يشتغل جوه الموقع</option>' +
+        '<option value="1"' + (v.noEmbed ? ' selected' : '') + '>يفتح على فيسبوك</option>' +
+      '</select>';
+    box.appendChild(d);
+  });
+}
+
+function renderFb() {
+  const box = $("#fbList");
+  box.innerHTML = "";
+  (C.fbLinks || []).forEach((u, i) => {
+    const d = document.createElement("div");
+    d.className = "list-item";
+    d.innerHTML =
+      '<button class="del" data-del="fbLinks" data-i="' + i + '">امسح</button>' +
+      '<label>رابط ' + (i + 1) + '</label><input type="text" data-v="fbLinks.' + i + '" value="' + (u || "").replace(/"/g, "&quot;") + '">';
+    box.appendChild(d);
+  });
+}
+
+function renderComments() {
+  const box = $("#commentsList");
+  box.innerHTML = "";
+  if (!COMMENTS.length) { box.innerHTML = '<p class="hint">مفيش كومنتات لسه.</p>'; return; }
+  COMMENTS.forEach((c, i) => {
+    const d = document.createElement("div");
+    d.className = "cmt";
+    d.innerHTML =
+      '<b>' + (c.name || "") + (c.grade ? ' — ' + c.grade : '') + '</b>' +
+      '<div>' + (c.text || "").replace(/</g, "&lt;") + '</div>' +
+      '<div class="meta">' + (c.date || "") + '</div>' +
+      '<div class="bar"><button class="btn r" data-delc="' + i + '">امسح</button></div>';
+    box.appendChild(d);
+  });
+}
+
+/* ---------- events ---------- */
+function bind() {
+  $$("[data-k]").forEach(inp => {
+    inp.addEventListener("input", () => set(C, inp.dataset.k, inp.value));
+  });
+
+  document.body.addEventListener("input", e => {
+    const v = e.target.closest("[data-v]");
+    if (!v) return;
+    const path = v.dataset.v;
+    if (path.startsWith("fbLinks.")) C.fbLinks[Number(path.split(".")[1])] = v.value;
+    else set(C, path, v.value);
+  });
+
+  document.body.addEventListener("click", e => {
+    const del = e.target.closest("[data-del]");
+    if (del) {
+      const arr = del.dataset.del;
+      C[arr].splice(Number(del.dataset.i), 1);
+      if (arr === "videos") renderVideos();
+      if (arr === "bacVideos") renderBac();
+      if (arr === "fbLinks") renderFb();
+      return;
+    }
+    const dc = e.target.closest("[data-delc]");
+    if (dc) { COMMENTS.splice(Number(dc.dataset.delc), 1); renderComments(); }
+  });
+
+  $("#addVideo").addEventListener("click", () => { C.videos.push({ title: "فيديو جديد", meta: "", yt: "" }); renderVideos(); });
+  $("#addBac").addEventListener("click", () => { C.bacVideos.push({ title: "فيديو جديد", meta: "البكالوريا", reel: "", url: "" }); renderBac(); });
+  $("#addFb").addEventListener("click", () => { C.fbLinks.push(""); renderFb(); });
+  $("#addComment").addEventListener("click", () => {
+    const name = prompt("اسم صاحب الكومنت:");
+    if (!name) return;
+    const text = prompt("نص الكومنت:");
+    if (!text) return;
+    const grade = prompt("الصف (اختياري):") || "";
+    COMMENTS.unshift({ name: name, grade: grade, text: text, date: new Date().toISOString().slice(0, 10) });
+    renderComments();
+  });
+
+  $$("#tabs button").forEach(b => b.addEventListener("click", () => {
+    $$("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+    $$("[data-sec]").forEach(s => s.classList.toggle("hide", s.dataset.sec !== b.dataset.t));
+  }));
+
+  $("#saveBtn").addEventListener("click", save);
+  $("#dlContent").addEventListener("click", () => download("content.json", JSON.stringify(normalize(), null, 2)));
+  $("#dlComments").addEventListener("click", () => download("comments.json", JSON.stringify(COMMENTS, null, 2)));
+  $("#copyContent").addEventListener("click", () => {
+    const t = JSON.stringify(normalize(), null, 2);
+    navigator.clipboard.writeText(t).then(
+      () => note("اتنسخ. الصقه في content.json"),
+      () => note("النسخ مش شغال هنا — استخدم تنزيل content.json")
+    );
+  });
+  $("#resetBtn").addEventListener("click", () => {
+    localStorage.removeItem(LS_KEY);
+    localStorage.removeItem(LS_COMMENTS);
+    location.reload();
+  });
+}
+
+function normalize() {
+  const out = JSON.parse(JSON.stringify(C));
+  out.videos = (out.videos || []).map(v => ({ title: v.title || "", meta: v.meta || "", yt: ytId(v.yt) }));
+  out.bacVideos = (out.bacVideos || []).map(v => {
+    const o = { title: v.title || "", meta: v.meta || "", reel: fbReel(v.url || v.reel), url: v.url || "" };
+    if (v.noEmbed === "1" || v.noEmbed === true) o.noEmbed = true;
+    return o;
+  });
+  out.ownerVideo = { title: (out.ownerVideo || {}).title || "فيديو مستر محمد نصر", reel: fbReel((out.ownerVideo || {}).url), url: (out.ownerVideo || {}).url || "" };
+  return out;
+}
+
+function save() {
+  const n = normalize();
+  localStorage.setItem(LS_KEY, JSON.stringify(n));
+  localStorage.setItem(LS_COMMENTS, JSON.stringify(COMMENTS));
+  C = n;
+  note("اتحفظ على الجهاز. نزّل content.json وابعتهولنا عشان يترفع على الموقع.");
+}
+
+function note(msg) { $("#status").textContent = msg; }
+
+function download(name, text) {
+  const blob = new Blob([text], { type: "application/json;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+  note("نزّل " + name);
+}
+
+/* ---------- boot ---------- */
+function boot() {
+  const draft = localStorage.getItem(LS_KEY);
+  const cdraft = localStorage.getItem(LS_COMMENTS);
+
+  const p1 = fetch("content.json", { cache: "no-store" }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  const p2 = fetch("comments.json", { cache: "no-store" }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+
+  Promise.all([p1, p2]).then(([c, cm]) => {
+    C = draft ? JSON.parse(draft) : (c || { center: {}, booking: {}, about: {}, videos: [], bacVideos: [], ownerVideo: {}, fbLinks: [] });
+    if (!C.center) C.center = {};
+    ["videos", "bacVideos", "fbLinks"].forEach(k => { if (!Array.isArray(C[k])) C[k] = []; });
+    COMMENTS = cdraft ? JSON.parse(cdraft) : (Array.isArray(cm) ? cm : []);
+    fillFields(); renderVideos(); renderBac(); renderFb(); renderComments(); bind();
+    if (draft) note("فيه نسخة محفوظة على الجهاز — دي اللي ظاهرة.");
+  });
+}
+
+$("#enterBtn").addEventListener("click", () => {
+  const v = $("#pass").value.trim();
+  if (v === DEFAULT_PASS) {
+    $("#gate").classList.add("hide");
+    $("#panel").classList.remove("hide");
+    boot();
+  } else {
+    $("#gateMsg").textContent = "كلمة السر غلط.";
+  }
+});
+$("#pass").addEventListener("keydown", e => { if (e.key === "Enter") $("#enterBtn").click(); });
+</script>
+</body>
+</html>

@@ -23,8 +23,8 @@ const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const playIcon = '<span class="play"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
 const soonIcon = '<span class="play">هيترفع قريب</span>';
 
-function waLink(text) {
-  return "https://wa.me/" + CONTENT.center.wa + "?text=" + encodeURIComponent(text);
+function waLink(text, num) {
+  return "https://wa.me/" + (num || CONTENT.center.wa) + "?text=" + encodeURIComponent(text);
 }
 
 function fbEmbed(reel) {
@@ -179,7 +179,7 @@ function init() {
   const generic = "السلام عليكم، عايز أستفسر عن حصص أولى ثانوي — ترم تاني";
   ["#footWa", "#fabWa", "#faqWa"].forEach(sel => {
     const a = $(sel);
-    if (a) a.href = CONTENT.center.wa ? waLink(generic) : "#booking";
+    if (a) a.href = (CONTENT.center.waContact || CONTENT.center.wa) ? waLink(generic, CONTENT.center.waContact) : "#booking";
   });
 
   /* فيسبوك */

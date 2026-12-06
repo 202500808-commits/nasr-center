@@ -747,3 +747,13 @@ section[id]{scroll-margin-top:88px}
 
 .why-note{display:inline-block;margin-top:6px;padding:10px 16px;border-radius:14px;background:linear-gradient(120deg,rgba(55,183,210,.16),rgba(43,58,134,.10));border:1px solid rgba(43,58,134,.18);color:#0f1c40;font-size:16.5px}
 .why-note b{font-weight:800}
+
+/* phone numbers */
+.phones{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.ph{display:flex;align-items:center;gap:10px;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:#0f1c40;font-weight:700;min-height:52px;box-shadow:0 2px 8px rgba(15,28,64,.05)}
+.ph b{font-size:19px;letter-spacing:.5px}
+.ph-k{font-size:12.5px;color:#4b6675;font-weight:700}
+.ph:active{background:#eef7fa}
+.foot-phones{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px;font-size:14px}
+.foot-phones a{color:inherit;text-decoration:none;padding:8px 4px;display:inline-block;min-height:40px}
+.foot-phones b{font-size:15.5px;letter-spacing:.4px}

@@ -170,7 +170,8 @@ function init() {
   const mapLink = $("#mapLink");
   if (mapLink) mapLink.href = "https://www.google.com/maps/search/?api=1&query=" + q;
   const frame = $("#mapFrame");
-  if (frame) frame.src = "https://maps.google.com/maps?q=" + q + "&z=15&hl=ar&output=embed";
+  const placeQ = frame && frame.dataset.place ? encodeURIComponent(frame.dataset.place) : q;
+  if (frame) frame.src = "https://maps.google.com/maps?q=" + placeQ + "&z=16&hl=ar&output=embed";
   const mf = $("#mapFallbackLink");
   if (mf) mf.href = "https://www.google.com/maps/search/?api=1&query=" + q;
 
